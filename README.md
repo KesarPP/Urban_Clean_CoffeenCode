@@ -27,32 +27,13 @@
 
 ## 🛠️ Tech Stack
 
-- **Frontend**: [React 19](https://react.dev/) + [Vite 8](https://vitejs.dev/)
-- **Styling**: [Tailwind CSS 4](https://tailwindcss.com/) + [Framer Motion](https://www.framer.com/motion/) (for smooth animations)
+- **Frontend (Web)**: [React 19](https://react.dev/) + [Vite 8](https://vitejs.dev/)
+- **Mobile App**: Flutter
 - **Backend/DB**: [Firebase](https://firebase.google.com/) (Auth, Firestore, Storage)
-- **Icons**: [Lucide React](https://lucide.dev/)
-- **Charts**: [Recharts](https://recharts.org/)
-- **Maps**: [Leaflet](https://leafletjs.com/) (with [React-Leaflet](https://react-leaflet.js.org/))
 
 ---
 
-## 🏗️ Project Structure
-
-```text
-src/
-├── components/       # Reusable UI elements (Hero, Navbar, Footer)
-├── context/          # State management (Theming, Auth)
-├── firebase/         # Configuration and service layer
-├── layouts/          # Citizen and Admin page shells
-├── pages/
-│   ├── admin/        # Admin-only dashboards and login
-│   └── citizen/      # Citizen-facing reporting and tracking
-└── main.jsx          # Entry point
-```
-
----
-
-## ⚙️ Installation & Setup
+## ⚙️ Installation & Setup (Web)
 
 1. **Clone the repository:**
    ```bash
@@ -66,20 +47,24 @@ src/
    ```
 
 3. **Configure Firebase:**
-   Create a `.env` file in the root directory and add your Firebase credentials:
-   ```env
-   VITE_FIREBASE_API_KEY=your_api_key
-   VITE_FIREBASE_AUTH_DOMAIN=your_auth_domain
-   VITE_FIREBASE_PROJECT_ID=your_project_id
-   VITE_FIREBASE_STORAGE_BUCKET=your_storage_bucket
-   VITE_FIREBASE_MESSAGING_SENDER_ID=your_sender_id
-   VITE_FIREBASE_APP_ID=your_app_id
-   ```
+   Create a `.env` file in the root directory and add your Firebase credentials.
 
 4. **Run the development server:**
    ```bash
    npm run dev
    ```
+
+---
+
+## 📱 Installation & Setup (Mobile - Flutter)
+
+This project contains a Flutter mobile application.
+
+A few resources to get you started if this is your first Flutter project:
+- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
+- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+
+For help getting started with Flutter development, view the [online documentation](https://docs.flutter.dev/).
 
 ---
 
